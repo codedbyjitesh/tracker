@@ -1,0 +1,26 @@
+.budget{
+    padding: 50px;
+    border: 1px solid black;
+    margin: 10px;
+    background-color: aliceblue;
+    border-radius: 15px;
+}
+.budget input {
+    font-family: cursive;
+    padding: 5px;
+    border-radius: 15px;
+    border: none;
+    margin: 5px;
+}
+.budget button{
+    padding: 5px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin: 10px;
+}
+.inputs{
+    display: flex;
+    flex-direction: column;
+}

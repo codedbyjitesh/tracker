@@ -1,0 +1,15 @@
+.card{
+    background-color: white;
+    box-shadow: 2px;
+    border-radius: 25px;
+    margin: 20px;
+}
+.card p{
+    color: black;
+    font-family: cursive;
+    font-size: 20px;
+}
+.card h1{
+    color: black;
+    font-family: cursive;
+}
